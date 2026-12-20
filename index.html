@@ -22,12 +22,15 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
 nav a{color:var(--t);text-decoration:none;font-weight:600}
 nav a:hover{color:var(--r)}
-.hero{background:var(--d);color:#fff;padding:72px 0 64px}
+.hero{background:linear-gradient(90deg,rgba(80,6,10,.94) 0%,rgba(80,6,10,.82) 38%,rgba(80,6,10,.25) 75%,rgba(80,6,10,.1) 100%),var(--d) url(zweeloo-dorp-klein.jpg) 62% 62%/cover no-repeat;color:#fff;padding:110px 0 100px}
+@media(min-width:900px){.hero{background-image:linear-gradient(90deg,rgba(80,6,10,.94) 0%,rgba(80,6,10,.82) 38%,rgba(80,6,10,.25) 75%,rgba(80,6,10,.1) 100%),url(zweeloo-dorp.jpg)}}
+@media(max-width:760px){.hero{background:linear-gradient(180deg,rgba(80,6,10,.88) 0%,rgba(80,6,10,.6) 100%),var(--d) url(zweeloo-dorp-klein.jpg) 62% 62%/cover no-repeat;padding:72px 0 64px}}
 .herogrid{display:flex;align-items:center;justify-content:space-between;gap:32px}
 .herologo{background:#fff;border-radius:50%;width:260px;height:260px;flex:none;box-shadow:0 8px 30px rgba(0,0,0,.25)}
 @media(max-width:760px){.herogrid{flex-direction:column-reverse;align-items:flex-start}.herologo{width:170px;height:170px}}
 .hero small{display:block;letter-spacing:.14em;font-weight:700;color:#F3C6C8;font-size:14px;margin-bottom:14px}
 .hero h1{margin:0 0 14px;font-size:clamp(38px,7vw,64px);line-height:1.05;font-weight:800}
+.hero h1,.hero p{text-shadow:0 1px 12px rgba(0,0,0,.35)}
 .hero p{margin:0 0 26px;font-size:clamp(19px,2.6vw,24px);color:#FBEBEC;max-width:640px}
 .btn{display:inline-block;background:#fff;color:var(--d);padding:13px 22px;border-radius:6px;font-weight:700;text-decoration:none}
 .btn.alt{background:transparent;color:#fff;border:2px solid #fff;margin-left:10px}
@@ -86,7 +89,6 @@ footer a{color:#fff}
 <a class="btn" href="#meedoen">Doe mee</a>
 <a class="btn alt" href="#agenda">Bekijk de agenda</a>
 </div>
-<img class="herologo" src="logo.png" alt="" width="260" height="260">
 </div>
 </div>
 
@@ -233,6 +235,7 @@ footer a{color:#fff}
 <div class="wrap">
 <p style="margin:0 0 6px"><b style="color:#fff">Noodplan Zweeloo</b> · een initiatief van inwoners, met steun van Dorpsbelangen Zweeloo en het Vfonds (Samen Weerbaar).</p>
 <p style="margin:0">Vragen of ideeën? <a href="mailto:noodplanzweeloo@gmail.com">noodplanzweeloo@gmail.com</a>. Deze website is voor Zweeloo en bevat geen persoonsgegevens.</p>
+<p style="margin:6px 0 0;font-size:13px;opacity:.85">Luchtfoto Zweeloo: Gemeente Coevorden.</p>
 </div>
 </footer>
 
