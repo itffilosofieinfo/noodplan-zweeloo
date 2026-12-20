@@ -1,0 +1,8 @@
+Noodplan Zweeloo - website (eerste versie)
+
+1. Maak op GitHub een NIEUWE repository, bijvoorbeeld "noodplan-zweeloo-website". Niet de bestaande repo "noodplan-zweeloo" gebruiken.
+2. Upload index.html en slides.pdf (de PDF van de slides, precies met die naam).
+3. Settings > Pages > Source: "Deploy from a branch", branch main, map / (root).
+4. Na een minuut staat de site op https://<gebruikersnaam>.github.io/noodplan-zweeloo-website/
+
+De pagina vraagt Google (zoekmachines) om hem niet te tonen (noindex) en gebruikt geen externe lettertypen of trackers.
