@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Noodplan Zweeloo</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="Samen maken we een noodplan voor Zweeloo. Lees wat we doen, wanneer we bijeenkomen en hoe je meedoet.">
 <style>
 :root{--r:#B3121A;--d:#6E0B10;--l:#FBEBEC;--t:#1F1416;--g:#5A4A4C;--line:#E3C9CB}
@@ -15,11 +17,15 @@ a{color:var(--r)}
 .wrap{max-width:960px;margin:0 auto;padding:0 22px}
 header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
-.brand{font-weight:800;color:var(--r);letter-spacing:.04em;font-size:15px;text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--r);letter-spacing:.04em;font-size:15px;text-decoration:none}
+.brand img{display:block;height:48px;width:48px}
 nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
 nav a{color:var(--t);text-decoration:none;font-weight:600}
 nav a:hover{color:var(--r)}
 .hero{background:var(--d);color:#fff;padding:72px 0 64px}
+.herogrid{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.herologo{background:#fff;border-radius:50%;width:260px;height:260px;flex:none;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+@media(max-width:760px){.herogrid{flex-direction:column-reverse;align-items:flex-start}.herologo{width:170px;height:170px}}
 .hero small{display:block;letter-spacing:.14em;font-weight:700;color:#F3C6C8;font-size:14px;margin-bottom:14px}
 .hero h1{margin:0 0 14px;font-size:clamp(38px,7vw,64px);line-height:1.05;font-weight:800}
 .hero p{margin:0 0 26px;font-size:clamp(19px,2.6vw,24px);color:#FBEBEC;max-width:640px}
@@ -58,7 +64,7 @@ footer a{color:#fff}
 
 <header class="top">
 <div class="wrap">
-<a class="brand" href="#top">NOODPLAN ZWEELOO</a>
+<a class="brand" href="#top" aria-label="Noodplan Zweeloo, naar boven"><img src="logo.png" alt="Logo Noodplan Zweeloo" width="48" height="48"><span>NOODPLAN ZWEELOO</span></a>
 <nav aria-label="Hoofdmenu">
 <a href="#waarom">Waarom</a>
 <a href="#situaties">Noodsituaties</a>
@@ -72,12 +78,15 @@ footer a{color:#fff}
 <main id="top">
 
 <div class="hero">
-<div class="wrap">
+<div class="wrap herogrid">
+<div>
 <small>ZWEELOO · SAMEN WEERBAAR</small>
 <h1>In ons dorp sta je niet alleen</h1>
 <p>Samen maken we een noodplan voor Zweeloo. Van en voor de inwoners, met plezier gemaakt.</p>
 <a class="btn" href="#meedoen">Doe mee</a>
 <a class="btn alt" href="#agenda">Bekijk de agenda</a>
+</div>
+<img class="herologo" src="logo.png" alt="" width="260" height="260">
 </div>
 </div>
 
@@ -187,6 +196,7 @@ footer a{color:#fff}
 </div>
 </section>
 
+<!-- Slides-sectie tijdelijk uitgezet tot slides.pdf is toegevoegd:
 <section id="slides" class="tint">
 <div class="wrap narrow">
 <h2>De slides van 18 december</h2>
@@ -194,6 +204,7 @@ footer a{color:#fff}
 <a class="btn red" href="slides.pdf">Download de slides (pdf)</a>
 </div>
 </section>
+-->
 
 <section id="meedoen">
 <div class="wrap narrow">
